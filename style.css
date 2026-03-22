@@ -1,0 +1,20 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.logo{
+  padding-top: 16px;
+  padding-right: 1341px;
+  padding-bottom: 10px;
+  padding-left: 120px;
+}
+
+
+ nav .menu{
+    display: flex;
+    list-style-type: none;
+    align-items: center;
+    gap: 32px;
+ }
